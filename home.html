@@ -73,8 +73,8 @@ initThemeControls();
       const displayedAmount = Number.isFinite(entry.amount) ? money(entry.amount) : "—";
       const amount = '<span class="amount-wrap"><span>' + displayedAmount + '</span>' + editAmountButton(entry) + '</span>';
       const action = isPinned
-        ? '<button class="x" data-pin-del="' + esc(entry.id) + '" aria-label="Delete pinned transaction ' + esc(entry.description) + '">×</button>'
-        : '<button class="x" data-del="' + esc(entry.id) + '" aria-label="Delete ' + esc(entry.description) + '">×</button>';
+        ? '<button type="button" class="x delete-action" data-pin-del="' + esc(entry.id) + '" aria-label="Delete pinned transaction ' + esc(entry.description) + '"><span class="delete-icon" aria-hidden="true">×</span><span class="delete-label">Delete</span></button>'
+        : '<button type="button" class="x delete-action" data-del="' + esc(entry.id) + '" aria-label="Delete ' + esc(entry.description) + '"><span class="delete-icon" aria-hidden="true">×</span><span class="delete-label">Delete</span></button>';
       return '<tr><td class="c-date">' + date + '</td><td class="c-desc">' + description + '</td><td class="c-cat">' + esc(entry.category) + '</td><td class="r c-amt ' + cls + '">' + amount + '</td><td class="c-x">' + action + "</td></tr>";
     }).join("");
     return '<div style="overflow-x:auto"><table class="ledger"><thead><tr><th>Date</th><th>Description</th><th>Category</th><th class="r">Amount (' + esc(S.currency) + ')</th><th></th></tr></thead><tbody>' + rows + '</tbody><tfoot><tr><td colspan="3">Total ' + label.toLowerCase() + '</td><td class="r ' + cls + '">' + money(total) + '</td><td></td></tr></tfoot></table></div>';

@@ -43,7 +43,7 @@ h1{margin:0 0 6px;font-size:32px;font-weight:800}
 .ledger td{padding:13px 20px;border-bottom:1px solid var(--row)}
 .ledger .r{text-align:right;font-weight:700;white-space:nowrap}
 .ledger tfoot td{background:var(--bg);font-weight:800}
-.ledger .x{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--mut);font-size:18px;cursor:pointer}
+.ledger .x{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--mut);font-size:18px;cursor:pointer}.delete-label{display:none}
 .ledger .x:hover{background:var(--row)}
 .amount-wrap{display:inline-flex;align-items:center;justify-content:flex-end;gap:8px}
 .amount-edit{min-height:30px;padding:0 9px;border:1px solid var(--line);border-radius:7px;background:var(--card);color:var(--grn);font-size:12px;font-weight:800;cursor:pointer}
@@ -78,7 +78,7 @@ dialog{border:1px solid var(--line);border-radius:16px;padding:28px;width:min(42
 .hd{padding:12px 16px}.wrap{padding:20px 16px 32px}h1{font-size:24px}.sub{font-size:14px}
 .nv{width:100%;flex-wrap:wrap}.nv a{flex:1;text-align:center;padding:12px 0}.nv .logout{display:none}.theme-picker{margin-left:auto}
 .mf{width:100%;gap:6px}.mf .sq{flex:0 0 40px;width:40px;min-height:40px}.mf>div{flex:1;min-width:0}.mf #month{min-width:0!important;width:100%}.bar{gap:14px}.sum{gap:8px}.sum b{font-size:24px}.sum .card{flex:1 1 calc(50% - 4px);min-width:0;padding:14px}.sum .card:first-child{flex-basis:calc(50% - 4px)}.sum .card:nth-child(3){flex-basis:100%}
-.ledger thead,.ledger .c-cat{display:none}.ledger tr{display:grid;grid-template-columns:1fr auto;grid-template-areas:"d a" "t x";padding:9px 12px;border-top:1px solid var(--row);align-items:center;gap:2px}.ledger td{padding:0;border:0}.c-desc{grid-area:d;font-weight:700;font-size:14px}.c-amt{grid-area:a}.c-date{grid-area:t;color:var(--mut);font-size:12px}.c-x{grid-area:x}.ledger .m{display:inline;color:var(--mut);font-weight:500}.ledger tfoot tr{grid-template-areas:"d a"}.ledger tfoot td:first-child{grid-area:d}
+.ledger thead,.ledger .c-cat{display:none}.ledger tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"d a" "t x";padding:9px 12px;border-top:1px solid var(--row);align-items:center;gap:6px}.ledger td{padding:0;border:0}.c-desc{grid-area:d;font-weight:700;font-size:14px;min-width:0}.c-amt{grid-area:a}.c-date{grid-area:t;color:var(--mut);font-size:12px}.c-x{grid-area:x}.ledger .delete-action{width:auto;min-width:44px;min-height:44px;height:44px;padding:0 12px;border:1px solid var(--red);border-radius:8px;background:var(--card);color:var(--red);font-size:13px;font-weight:800}.ledger .delete-icon{display:none}.ledger .delete-label{display:inline}.ledger .m{display:inline;color:var(--mut);font-weight:500}.ledger tfoot tr{grid-template-areas:"d a"}.ledger tfoot td:first-child{grid-area:d}
 .side{flex-direction:row;flex-basis:100%;overflow-x:auto}.sec{padding:20px}.pinned-admin{align-items:flex-start;flex-direction:column}.row-actions{justify-content:flex-start}
 .login .brand{flex-basis:100%;padding:32px 24px;min-height:300px;gap:24px}.login .brand h1{font-size:34px}.login .form{padding:28px 24px;align-items:flex-start}.login .card{border:0;padding:0;background:transparent}.login-theme{top:12px;right:12px}
 }
