@@ -31,7 +31,7 @@ Test locally with live reload: run `npx live-server --host=127.0.0.1 --port=4176
 
 ### Preview workflow
 
-Use the `preview` branch for changes you want to review before they reach the live site. Push that branch and Vercel automatically creates or updates its preview deployment. Test the preview URL on both phone and desktop, then merge the approved change into `Main` to publish it.
+Use the `preview-channel` branch for changes you want to review before they reach the live site. Push that branch and Vercel automatically creates or updates its preview deployment. Test the preview URL on both phone and desktop, then merge the approved change into `Main` to publish it.
 
 ## What is stored where
 - `settings`: site name, tagline, home page title and description, currency.
